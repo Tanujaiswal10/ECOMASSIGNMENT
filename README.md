@@ -22,7 +22,7 @@ ecommerce-api/
 │   ├── db.js             # MongoDB connection
 │   └── stripe.js         # Stripe client
 ├── controllers/
-│   ├── authController.js
+│   ├── userController.js
 │   ├── cartController.js
 │   ├── orderController.js
 │   ├── paymentController.js
@@ -38,21 +38,19 @@ ecommerce-api/
 │   ├── Product.js
 │   └── User.js
 ├── routes/
-│   ├── authRoutes.js
+│   ├── userRoutes.js
 │   ├── cartRoutes.js
 │   ├── orderRoutes.js
 │   ├── paymentRoutes.js
 │   └── productRoutes.js
+    └── indexRoute.js
 ├── services/
-│   ├── authService.js
+│   ├── userService.js
 │   ├── cartService.js
 │   ├── orderService.js
 │   ├── paymentService.js
 │   └── productService.js
-├── utils/
-│   └── asyncHandler.js
 ├── .env
-├── .env.example
 ├── .gitignore
 ├── package.json
 └── server.js
